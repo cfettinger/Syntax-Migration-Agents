@@ -12,6 +12,7 @@ A collection of agent specs and specifications for migrating legacy postal-deliv
 
 ## Postal migration — summary
 
+- **User guide:** [`Postal_Upload_Download_Guide.docx`](Postal/Postal_Upload_Download_Guide.docx) covers uploading and downloading Postal data files.
 - **Today:** a VB.NET WinForms app reads a ~209 MB (national) fixed-width file and inserts rows into `Delstat` via `System.Data.SqlClient`.
 - **Target:** a .NET 10 web app on Azure App Service:
   - The browser uploads the file **directly** to Azure Blob Storage using a user-delegation SAS (block upload, no file body through App Service).

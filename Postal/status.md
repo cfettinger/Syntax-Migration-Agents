@@ -3,6 +3,7 @@
 **Last Updated:** 2026-11-13T19:30:00Z (spec v1.5; **ALL SERVICES LIVE IN PRODUCTION** — `postal-web` fully running with production data imported; long-time 404 on all Postal pages fixed; Postal.Api + Function live; all E2E tests PASSED. **Database fully synchronized via SQL DATA COMPARE; web traffic redirected to new `syntax5` and `syntax6` servers; legacy `syntax7` intentionally offline.** TypeScript upload page `/UploadTs` implemented and published (2026-11-13).)
 **Spec Version:** 1.5  
 **Executive Summary:** See [`EXECUTIVE_BRIEFING.md`](./EXECUTIVE_BRIEFING.md) for stakeholder overview (code complete ✅, Azure API + Function live ✅, upload UI feature complete ✅, website production live ✅, queue encoding alignment fix deployed ✅, all E2E tests PASSED ✅).  
+**User Guide:** [`Postal_Upload_Download_Guide.docx`](./Postal_Upload_Download_Guide.docx) covers uploading and downloading Postal data files.
 **Implementation Phase:** ✅ **PRODUCTION — fully live.** `postal-web`, `Postal.Api`, and `Postal.Function` all running in production; data imported end-to-end.
 **Agent:** Postal Migrator - GitHub Copilot (cfettinger / GitHub Copilot; model: GPT-5 / GitHub Copilot harness)
 See [`INTRANET_STATUS.md`](./INTRANET_STATUS.md) for SyntaxIntranet website status

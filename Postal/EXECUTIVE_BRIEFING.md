@@ -193,7 +193,8 @@ All artifacts in: `D:\Projects\Syntax-Migration-Agents\Postal\`
 
 | Document | Purpose | Size |
 |----------|---------|------|
-| `status.md` | Living tracker (Completed + In Progress + Next Steps) | 16 KB |
+| [`status.md`](./status.md) | Living tracker (Completed + In Progress + Next Steps) | 16 KB |
+| [`Postal_Upload_Download_Guide.docx`](./Postal_Upload_Download_Guide.docx) | User guide for uploading and downloading Postal data files | - |
 | `TASK_W4_BICEP_OPTIMIZATION.md` | Detailed implementation plan for blocker solution | 11 KB |
 | `QUOTA_BLOCKER_SOLUTION_SUMMARY.md` | Executive explanation of optimization | 7 KB |
 | `NEXT_STEPS_SUMMARY.md` | Handoff guide for all teams | 9 KB |
